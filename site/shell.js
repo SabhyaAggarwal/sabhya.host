@@ -264,6 +264,7 @@
     hist.push(line); hpos = hist.length;
     const [cmd, ...args] = line.match(/"[^"]*"|\S+/g).map((s) => s.replace(/^"|"$/g, ""));
     const fn = Object.prototype.hasOwnProperty.call(C, cmd) ? C[cmd] : null;
+    window.sa && sa("cmd", { c: fn || projectIds.includes(cmd) ? cmd : "(unknown)" });
     if (fn) await fn(args);
     else if (projectIds.includes(cmd)) { print(`'${cmd}' is a project. Try: open ${cmd}`, "dim"); }
     else print(`sabhya-sh: command not found: ${cmd}. Type 'help'.`, "bad");
