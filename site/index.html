@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>sabhya.host — guest login</title>
+<meta name="description" content="Log in to sabhya.host as a guest: a shell you can poke around in to find Sabhya Aggarwal's projects, PCBs and keyboards.">
+<link rel="canonical" href="https://sabhya.host/">
+<meta property="og:title" content="sabhya.host">
+<meta property="og:description" content="A shell with Sabhya's projects in it. Type help.">
+<meta property="og:url" content="https://sabhya.host/">
+<meta name="theme-color" content="#0d0a05">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="crt" id="crt">
+  <div class="bezel">
+    <div class="screen" id="screen" role="log" aria-live="polite" aria-label="Terminal output">
+      <div id="out"></div>
+      <form id="line" class="line" autocomplete="off" hidden>
+        <label for="cmd" class="prompt" id="prompt"></label>
+        <input id="cmd" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" aria-label="Command">
+      </form>
+    </div>
+  </div>
+  <div class="quick" id="quick" aria-label="Quick commands"></div>
+  <p class="plate"><span class="led" aria-hidden="true"></span>sabhya.host · model SH-01 · <a href="https://sabhya.me">sabhya.me</a> · <a href="https://sabhya.ai">.ai</a> · <a href="https://sabhya.cfd">.cfd</a> · <a href="https://sabhya.vip">.vip</a></p>
+</div>
+<noscript><p style="color:#ffb000;font-family:monospace;padding:20px">This terminal needs JavaScript. Projects: <a style="color:#ffd27a" href="https://github.com/SabhyaAggarwal">github.com/SabhyaAggarwal</a></p></noscript>
+<script src="/data.js"></script>
+<script src="/shell.js"></script>
+</body>
+</html>
